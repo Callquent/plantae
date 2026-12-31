@@ -7,3 +7,8 @@ data/seedlings.json
 data/base.db
 data/base.db-*
 data/uploads
+*.tsbuildinfo
+.env
+src/generated/
+data/
+*.db
