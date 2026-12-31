@@ -35,6 +35,10 @@ export default function Nav() {
       aria-label="Menu principal"
       className="mx-auto flex max-w-5xl items-center gap-1 overflow-x-auto px-1.5 py-2 sm:gap-3 sm:px-4"
     >
+      <Link href="/" aria-label="Accueil" className="shrink-0">
+        <img src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/logo.svg`} alt="" width={32} height={32} />
+      </Link>
+
       <Link
         href={DASHBOARD.href}
         aria-current={dashboardActive ? "page" : undefined}
