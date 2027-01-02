@@ -7,8 +7,8 @@
   /* Surfaces et encre */
   --color-ground: #ebf0ea; /* brume : fond des pages */
   --color-surface: #fafbf8; /* feuille : panneaux et tuiles */
-  --color-ink: #1d3328; /* encre conifère : titres et texte */
-  --color-muted: #566a5d; /* texte secondaire */
+  --color-ink: #2d4f2b; /* encre conifère : titres et texte */
+  --color-muted: #667d63; /* texte secondaire */
   --color-line: #cbd7cc; /* traits fins */
 
   /* Sens des couleurs : eau, soleil, alerte, jeune pousse */
@@ -19,8 +19,8 @@
   --color-alert: #b8402f;
   --color-leaf: #a6c93a;
   --color-leaf-deep: #44600f;
-  --color-fern: #2f8f5b;
-  --color-fern-deep: #1d5a3a;
+  --color-fern: #3cad32;
+  --color-fern-deep: #2f8927;
   --color-dusk: #6a5da6;
   --color-ember: #c2622a;
   --color-rose: #b8477f;
@@ -29,14 +29,14 @@
   /* La rampe « green » de Tailwind devient la rampe conifère de l'application */
   --color-green-50: #f1f6f1;
   --color-green-100: #e2ebe3;
-  --color-green-200: #cbdace;
-  --color-green-300: #a5bfab;
-  --color-green-400: #73957e;
-  --color-green-500: #4a7a5b;
-  --color-green-600: #346647;
-  --color-green-700: #24573f;
-  --color-green-800: #1b4632;
-  --color-green-900: #1d3328;
+  --color-green-200: #cddbca;
+  --color-green-300: #a8c0a4;
+  --color-green-400: #799874;
+  --color-green-500: #5a9053;
+  --color-green-600: #498841;
+  --color-green-700: #378432;
+  --color-green-800: #2a6c26;
+  --color-green-900: #2d4f2b;
 }
 
 @layer base {

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   appleWebApp: { capable: true, title: "Mes plantes", statusBarStyle: "default" },
 };
 
-export const viewport: Viewport = { themeColor: "#24573f" };
+export const viewport: Viewport = { themeColor: "#378432" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
